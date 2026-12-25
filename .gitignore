@@ -1,0 +1,22 @@
+# 构建产物
+/target/
+**/*.rs.bk
+
+# 临时目录（cargo 缓存、测试工程）
+/temp/daily/
+
+# 本地工具输出
+*.log
+
+
+# Python 缓存（tools/ 下的小脚本）
+__pycache__/
+
+# 打包产物
+/dist/
+
+# AI 协同文档（私有仓库 beam-private 同步，勿公开）
+/AGENTS.md
+/docs/PROGRESS.md
+/docs/DESIGN.md
+/docs/BUILD.md
